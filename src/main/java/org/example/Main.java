@@ -44,6 +44,7 @@ public class Main {
         System.out.println(library.getStats());
         library.printAvailable();
         library.findByAuthor("Достоевский Ф.");
+        System.out.println("Hello");
 
     }
 
